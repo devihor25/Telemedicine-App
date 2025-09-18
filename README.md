@@ -1,14 +1,4 @@
-Check out our application here: https://telemedicine-application.web.app/
-
-For testing purposes, please use email: test123@gmail.com password: test123
-
 # Telemedicine Application 
-
-## Project Purpose
-
-This project was designed as a Senior Project for Kennesaw State University for Spring Semester 2020.
-
-Group Members: Tyler Odom, Rohan Desai, Ronak Desai, Leo Hayes, Juan Huaca
 
 ## Project Features
 
@@ -40,7 +30,5 @@ The components used for this project, and their purpose, are as following:
 - Agora.io for online video hosting
 
 ## How to run the project on a computer
-
-Follow the directions below to run the project. Alternatively, you can interact with our project without use of programming at https://telemedicine-application.web.app/.
 
 In order to run the project, first navigate to the working directory that contains the project. Inside of there, you should open up a terminal and run the commands 'npm install' and wait for the installation to finish. After the program has been installed, you can run the program on your computer with the command 'ng serve.' Afterwards, navigate to `http://localhost:4200/` to see the project. The app will automatically reload if you change any of the source files.
